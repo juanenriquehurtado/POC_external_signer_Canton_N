@@ -1,0 +1,24 @@
+{
+  "name": "wallet-client",
+  "version": "1.0.0",
+  "description": "Canton DevNet external-signer POC client",
+  "type": "module",
+  "main": "allocate-and-ping.mjs",
+  "scripts": {
+    "start": "node allocate-and-ping.mjs",
+    "ping": "node allocate-and-ping.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@canton-network/wallet-sdk": "^0.9.0",
+    "dotenv": "^16.4.5",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2",
+    "open": "^9.1.0",
+    "openid-client": "^5.6.5",
+    "pino": "^9.3.2",
+    "uuid": "^9.0.1"
+  }
+}
